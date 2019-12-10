@@ -1,4 +1,4 @@
-# Sprint \#2
+# Sprint \#3
 ## 1. Resumo da Sprint
 - Número da Sprint: 3;
 - Data de início: 06 de dezembro de 2019;
