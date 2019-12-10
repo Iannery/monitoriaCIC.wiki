@@ -22,9 +22,9 @@ Na seção 4 deste documento, temos os Logs de cada resultado apresentado das fe
 +---------------------------------------+------------+
 | File                                  | % covered  |
 +---------------------------------------+------------+
-| app/controllers/tarefas_controller.rb	|   93.94 %	 |
-| app/helpers/tarefas_helper.rb	        |   100.0 %	 |
-| app/models/tarefa.rb	                |   100.0 %	 |
+| app/controllers/tarefas_controller.rb	|   93.94 #  |
+| app/helpers/tarefas_helper.rb	        |   100.0 %  |
+| app/models/tarefa.rb	                |   100.0 %  |
 +---------------------------------------+------------+
 ```
 
